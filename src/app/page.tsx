@@ -2,9 +2,10 @@
 
 import React, { useState } from "react";
 import Hero from "@/components/sections/Hero";
+import About from "@/components/sections/About";
 import Skills from "@/components/sections/Skills";
 import Projects from "@/components/sections/Projects";
-import Timeline from "@/components/sections/Timeline";
+import Education from "@/components/sections/Education";
 import Contact from "@/components/sections/Contact";
 import { Project } from "@/data/projects";
 import { AnimatePresence, motion } from "framer-motion";
@@ -42,9 +43,11 @@ export default function Home() {
 
           {/* Nav links */}
           <nav className="hidden md:flex items-center gap-2 text-[15px] font-semibold text-muted">
+            <a href="#" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">Home</a>
+            <a href="#about" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">About</a>
             <a href="#skills" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">Skills</a>
             <a href="#projects" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">Projects</a>
-            <a href="#timeline" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">Journey</a>
+            <a href="#education" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">Education</a>
             <a href="#contact" className="px-3 py-2 rounded-xl hover:bg-slate-50 hover:text-foreground transition-all duration-200">Contact</a>
             <a 
               href="/assets/Karthik_HR_Resume_OnePage.pdf" 
@@ -98,11 +101,20 @@ export default function Home() {
             </a>
           </div>
         </div>
+        <nav className="md:hidden max-w-6xl mx-auto px-6 pb-3 flex items-center gap-1 overflow-x-auto text-xs font-semibold text-muted" aria-label="Mobile navigation">
+          <a href="#" className="px-3 py-2 rounded-lg hover:bg-slate-50 whitespace-nowrap">Home</a>
+          <a href="#about" className="px-3 py-2 rounded-lg hover:bg-slate-50 whitespace-nowrap">About</a>
+          <a href="#skills" className="px-3 py-2 rounded-lg hover:bg-slate-50 whitespace-nowrap">Skills</a>
+          <a href="#projects" className="px-3 py-2 rounded-lg hover:bg-slate-50 whitespace-nowrap">Projects</a>
+          <a href="#education" className="px-3 py-2 rounded-lg hover:bg-slate-50 whitespace-nowrap">Education</a>
+          <a href="#contact" className="px-3 py-2 rounded-lg hover:bg-slate-50 whitespace-nowrap">Contact</a>
+        </nav>
       </header>
 
       {/* 📐 SECTIONS RENDER */}
       <main className="flex-1">
         <Hero />
+        <About />
         <Skills 
           onHoverSkill={handleHoverSkill}
           hoveredSkillNames={hoveredSkillNames}
@@ -112,7 +124,7 @@ export default function Home() {
           hoveredProjectIds={hoveredProjectIds}
           onOpenCaseStudy={setActiveProject}
         />
-        <Timeline />
+        <Education />
         <Contact />
       </main>
 
@@ -139,12 +151,11 @@ export default function Home() {
               "addressLocality": "Bangalore",
               "addressCountry": "India"
             },
-            "jobTitle": "Full-Stack Software Engineer",
+            "jobTitle": "Computer Science Engineering Student and Software Developer",
             "alumniOf": "Bangalore Institute of Technology",
             "url": "https://github.com/Karthik-hr18",
             "knowsAbout": [
               "JavaScript",
-              "TypeScript",
               "Python",
               "Java",
               "SQL",
@@ -155,9 +166,6 @@ export default function Home() {
               "Express.js",
               "MongoDB",
               "Mongoose",
-              "PostgreSQL",
-              "FastAPI",
-              "Docker",
               "REST APIs",
               "JWT Authentication",
               "Role-Based Access Control",

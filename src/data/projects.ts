@@ -112,37 +112,26 @@ export const PROJECTS: Project[] = [
 export interface Skill {
   id: string;
   name: string;
-  category: "languages" | "frontend" | "backend" | "databases" | "ai" | "tools" | "core" | "devops";
+  category: "languages" | "frontend" | "backend" | "databases" | "ai" | "tools" | "core";
   projectIds: string[];
 }
 
 export const SKILLS: Skill[] = [
   { id: "java", name: "Java", category: "languages", projectIds: [] },
   { id: "javascript", name: "JavaScript", category: "languages", projectIds: ["jobtracker"] },
-  { id: "typescript", name: "TypeScript", category: "languages", projectIds: ["hiretrack", "pricing"] },
   { id: "python", name: "Python", category: "languages", projectIds: [] },
   { id: "sql", name: "SQL", category: "languages", projectIds: [] },
   { id: "html", name: "HTML5", category: "frontend", projectIds: [] },
   { id: "css", name: "CSS3", category: "frontend", projectIds: [] },
   { id: "react", name: "React.js", category: "frontend", projectIds: ["hiretrack", "jobtracker", "expense"] },
-  { id: "tailwind", name: "Tailwind CSS", category: "frontend", projectIds: ["hiretrack", "jobtracker"] },
-  { id: "framer", name: "Framer Motion", category: "frontend", projectIds: ["jobtracker"] },
-  { id: "dndkit", name: "@dnd-kit", category: "frontend", projectIds: ["jobtracker"] },
   { id: "nodejs", name: "Node.js", category: "backend", projectIds: ["hiretrack", "jobtracker", "expense"] },
   { id: "express", name: "Express.js", category: "backend", projectIds: ["hiretrack", "jobtracker", "expense"] },
-  { id: "fastapi", name: "FastAPI", category: "backend", projectIds: ["pricing"] },
   { id: "rest", name: "REST APIs", category: "backend", projectIds: ["hiretrack", "jobtracker", "expense"] },
   { id: "jwt", name: "JWT Authentication", category: "backend", projectIds: ["hiretrack", "jobtracker", "expense"] },
   { id: "rbac", name: "Role-Based Access Control (RBAC)", category: "backend", projectIds: ["hiretrack"] },
   { id: "mongodb", name: "MongoDB", category: "databases", projectIds: ["hiretrack", "jobtracker", "expense"] },
   { id: "mongoose", name: "Mongoose", category: "databases", projectIds: ["hiretrack", "jobtracker", "expense"] },
   { id: "sql-db", name: "SQL", category: "databases", projectIds: [] },
-  { id: "postgresql", name: "PostgreSQL", category: "databases", projectIds: [] },
-  { id: "docker", name: "Docker", category: "devops", projectIds: ["pricing"] },
-  { id: "cloudinary", name: "Cloudinary", category: "devops", projectIds: ["hiretrack"] },
-  { id: "zod", name: "Zod", category: "devops", projectIds: ["hiretrack"] },
-  { id: "joi", name: "Joi", category: "devops", projectIds: ["jobtracker"] },
-  { id: "vitest", name: "Vitest", category: "devops", projectIds: ["hiretrack"] },
   { id: "llm", name: "Large Language Models (LLMs)", category: "ai", projectIds: [] },
   { id: "rag", name: "Retrieval-Augmented Generation (RAG)", category: "ai", projectIds: [] },
   { id: "ai-agents", name: "AI Agents", category: "ai", projectIds: [] },
@@ -150,8 +139,8 @@ export const SKILLS: Skill[] = [
   { id: "github", name: "GitHub", category: "tools", projectIds: ["hiretrack", "jobtracker", "expense"] },
   { id: "vscode", name: "VS Code", category: "tools", projectIds: [] },
   { id: "postman", name: "Postman", category: "tools", projectIds: [] },
-  { id: "dsa", name: "Data Structures and Algorithms (DSA)", category: "core", projectIds: [] },
-  { id: "oop", name: "Object-Oriented Programming (OOP)", category: "core", projectIds: [] },
-  { id: "dbms", name: "Database Management Systems (DBMS)", category: "core", projectIds: [] },
+  { id: "dsa", name: "Data Structures and Algorithms", category: "core", projectIds: [] },
+  { id: "oop", name: "Object-Oriented Programming", category: "core", projectIds: [] },
+  { id: "dbms", name: "Database Management Systems", category: "core", projectIds: [] },
   { id: "networks", name: "Computer Networks", category: "core", projectIds: [] }
 ];

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Mail, MapPin, Copy, Check, ExternalLink, Send, Phone } from "lucide-react";
+import { GithubIcon, LinkedinIcon, LeetcodeIcon } from "@/components/ui/BrandIcons";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function Contact() {
@@ -27,7 +28,7 @@ export default function Contact() {
           <div className="h-0.5 w-12 bg-accent-indigo mt-3.5"></div>
           
           <p className="text-muted text-sm md:text-base leading-relaxed max-w-md pt-2">
-            I am actively seeking SDE-1 backend or full-stack placements. Feel free to reach out for roles, project collaborations, or technical discussions.
+            I am currently open to internship and full-time opportunities in software engineering, backend development, and full-stack development. Feel free to reach out for professional opportunities, collaborations, or technical discussions.
           </p>
 
           <div className="space-y-4 pt-6 text-sm md:text-base text-muted">
@@ -42,6 +43,11 @@ export default function Contact() {
             <div className="flex items-center gap-3">
               <Phone className="w-4 h-4 text-accent-indigo shrink-0" />
               <span className="font-semibold text-slate-800">+91 8088734096</span>
+            </div>
+            <div className="flex items-center gap-5 pt-2">
+              <a href="https://github.com/Karthik-hr18" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="text-muted hover:text-foreground" title="GitHub"><GithubIcon className="w-5 h-5" /></a>
+              <a href="https://www.linkedin.com/in/karthik-h-r-71a9b1303/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="text-muted hover:text-foreground" title="LinkedIn"><LinkedinIcon className="w-5 h-5" /></a>
+              <a href="https://leetcode.com/u/hQLLFYhybs/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" className="text-muted hover:text-foreground" title="LeetCode"><LeetcodeIcon className="w-5 h-5" /></a>
             </div>
           </div>
         </div>
@@ -58,7 +64,7 @@ export default function Contact() {
               </div>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold uppercase tracking-wider shadow-xs select-none">
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-600 animate-pulse"></span>
-                Open for placements
+                Open to opportunities
               </span>
             </div>
 

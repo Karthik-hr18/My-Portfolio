@@ -3,8 +3,8 @@ import "./globals.css";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 
 export const metadata: Metadata = {
-  title: "Karthik H R | Full-Stack Developer & SDE",
-  description: "Portfolio of Karthik H R, a product-minded Full-Stack Developer, based in Bangalore. Building performant backend APIs and responsive user interfaces.",
+  title: "Karthik H R | Software Developer",
+  description: "Portfolio of Karthik H R, a Computer Science Engineering student building full-stack applications and backend-driven software systems in Bangalore.",
 };
 
 export default function RootLayout({

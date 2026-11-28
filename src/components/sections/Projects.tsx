@@ -55,6 +55,12 @@ export default function Projects({
   onOpenCaseStudy,
 }: ProjectsProps) {
   const [activeProjectId, setActiveProjectId] = useState<string | null>(null);
+  const orderedProjects = [
+    ...["hiretrack", "jobtracker", "expense"]
+      .map((id) => PROJECTS.find((project) => project.id === id))
+      .filter((project): project is Project => Boolean(project)),
+    ...PROJECTS.filter((project) => !["hiretrack", "jobtracker", "expense"].includes(project.id)),
+  ];
 
   const handleMouseEnter = (project: Project) => {
     setActiveProjectId(project.id);
@@ -88,13 +94,13 @@ export default function Projects({
           <h3 className="text-3xl font-bold text-foreground tracking-tight mt-3">Core Application Portfolio</h3>
           <div className="h-0.5 w-12 bg-accent-indigo mt-3.5"></div>
           <p className="text-muted text-sm md:text-base mt-4 max-w-xl">
-            Click on any project card for a detailed technical breakdown, including architecture decisions, trade-offs, and key implementation details.
+            Selected full-stack applications with working implementations and documented technical decisions.
           </p>
         </div>
 
         {/* Collapses to single-column stack below md breakpoint */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {PROJECTS.map((project) => {
+          {orderedProjects.map((project) => {
             const dimmed = isProjectDimmed(project);
             const isHighlighted = activeProjectId === project.id || (hoveredProjectIds && hoveredProjectIds.includes(project.id));
 
@@ -122,6 +128,11 @@ export default function Projects({
                 {project.id === "hiretrack" && (
                   <span className="absolute top-3 left-3 z-20 rounded-full border border-white/30 bg-white/95 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-accent-indigo shadow-sm">
                     Primary Project
+                  </span>
+                )}
+                {project.id === "pricing" && (
+                  <span className="absolute top-3 left-3 z-20 rounded-full border border-white/30 bg-white/95 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-violet-700 shadow-sm">
+                    Additional Project
                   </span>
                 )}
 

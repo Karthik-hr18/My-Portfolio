@@ -23,7 +23,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-[75vh] flex flex-col justify-center py-20 bg-white overflow-hidden">
+    <section id="home" className="relative min-h-[75vh] flex flex-col justify-center py-20 bg-white overflow-hidden">
       {/* Subtle Background Accent Blob */}
       <div className="absolute top-1/2 left-2/3 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-50/60 rounded-full blur-3xl -z-10 pointer-events-none" />
       
@@ -37,7 +37,7 @@ export default function Hero() {
             animate="visible"
             className="md:col-span-7 space-y-6 z-10"
           >
-            {/* Profile Avatar + Placement Kicker row */}
+            {/* Profile Avatar + Availability row */}
             <motion.div variants={itemVariants} className="flex items-center gap-5 pb-2 select-none">
               <div className="relative w-24 h-24 rounded-full overflow-hidden border-2 border-slate-200/80 bg-slate-50 shadow-sm shrink-0 flex items-center justify-center">
                 <Image
@@ -53,7 +53,7 @@ export default function Hero() {
                 <span className="text-lg font-extrabold text-accent-indigo">K</span>
               </div>
               <h2 className="text-xs md:text-sm font-bold tracking-widest text-accent-indigo uppercase border-l-2 border-border-translucent pl-5 py-3">
-                Actively Preparing for SDE-1 Placements
+                Open to Internship &amp; Full-Time Opportunities
               </h2>
             </motion.div>
 
@@ -62,9 +62,10 @@ export default function Hero() {
               variants={itemVariants} 
               className="text-3xl md:text-5xl font-extrabold tracking-tight text-foreground leading-tight"
             >
-              Hi, I&apos;m <span className="text-accent-indigo bg-gradient-to-r from-accent-indigo to-indigo-500 bg-clip-text text-transparent">Karthik H R</span>.
+              <span>Hi, I&apos;m </span>
+              <span className="text-accent-indigo bg-gradient-to-r from-accent-indigo to-indigo-500 bg-clip-text text-transparent">Karthik H R</span>.
               <br />
-              I build structured, performant web applications.
+              I build full-stack applications and backend-driven software systems.
             </motion.h1>
 
             {/* Short value statement */}
@@ -72,7 +73,7 @@ export default function Hero() {
               variants={itemVariants} 
               className="text-muted text-sm md:text-[15px] leading-relaxed max-w-xl"
             >
-              I am a Computer Science student based in Bangalore, focused on full-stack development and system design fundamentals. I design and build database-backed services, implement robust input validation and API logic, and create responsive, production-quality user interfaces. I enjoy writing clean, modular code and continuously learning new technologies to build scalable software.
+              I am a Computer Science Engineering student based in Bangalore, focused on full-stack development, backend engineering, and system design fundamentals. I enjoy building database-backed applications, designing REST APIs, implementing authentication and authorization, and developing responsive user interfaces. I focus on writing clean, modular code and understanding how software systems work beyond just the user interface.
             </motion.p>
 
             {/* Action Button Links */}
@@ -85,10 +86,10 @@ export default function Hero() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
-                href="#timeline"
+                href="#contact"
                 className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-border-translucent font-semibold text-xs text-muted hover:text-foreground hover:border-accent-indigo/50 transition-all shadow-xs hover:scale-[1.02] active:scale-[0.98]"
               >
-                My Learning Journey
+                Contact Me
               </a>
             </motion.div>
 
@@ -161,18 +162,18 @@ export default function Hero() {
                     <span className="text-slate-400">focus:</span> <span className="text-emerald-400">&quot;Backend &amp; Full-Stack Systems&quot;</span>,
                   </div>
                   <div className="pl-4">
-                    <span className="text-slate-400">status:</span> <span className="text-emerald-400">&quot;Open to SDE-1 Opportunities&quot;</span>,
+                    <span className="text-slate-400">status:</span> <span className="text-emerald-400">&quot;Open to Internship &amp; Full-Time Opportunities&quot;</span>,
                   </div>
                   <div className="pl-4">
                     <span className="text-slate-400">stack:</span> &#123;
                     <div className="pl-4">
-                      <span className="text-slate-400">languages:</span> [<span className="text-emerald-400">&quot;Java&quot;</span>, <span className="text-emerald-400">&quot;Python&quot;</span>, <span className="text-emerald-400">&quot;JavaScript&quot;</span>, <span className="text-emerald-400">&quot;TypeScript&quot;</span>],
+                      <span className="text-slate-400">languages:</span> [<span className="text-emerald-400">&quot;Java&quot;</span>, <span className="text-emerald-400">&quot;Python&quot;</span>, <span className="text-emerald-400">&quot;JavaScript&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
                     </div>
                     <div className="pl-4">
-                      <span className="text-slate-400">databases:</span> [<span className="text-emerald-400">&quot;MongoDB&quot;</span>, <span className="text-emerald-400">&quot;PostgreSQL&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
+                      <span className="text-slate-400">databases:</span> [<span className="text-emerald-400">&quot;MongoDB&quot;</span>, <span className="text-emerald-400">&quot;Mongoose&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
                     </div>
                     <div className="pl-4">
-                      <span className="text-slate-400">frameworks:</span> [<span className="text-emerald-400">&quot;React.js&quot;</span>, <span className="text-emerald-400">&quot;Node.js&quot;</span>, <span className="text-emerald-400">&quot;FastAPI&quot;</span>]
+                      <span className="text-slate-400">frameworks:</span> [<span className="text-emerald-400">&quot;React.js&quot;</span>, <span className="text-emerald-400">&quot;Node.js&quot;</span>, <span className="text-emerald-400">&quot;Express.js&quot;</span>]
                     </div>
                     <div className="pl-2">&#125;,</div>
                   </div>

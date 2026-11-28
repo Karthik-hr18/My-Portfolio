@@ -10,7 +10,7 @@ A premium, recruiter-facing personal portfolio website designed to showcase full
 
 * **Interactive Skills Matrix:** A fluidly synced tech stack grid where hovering over a technology highlights the projects utilizing it (and vice versa), illustrating relational full-stack architectures.
 * **Deep-Dive Case Study Center:** Custom centered technical reviews outlining real-world architectural decisions, database schemas, API design, challenges, engineering trade-offs, and typical recruiter interview questions.
-* **Learning Timeline:** Academic achievements at Bangalore Institute of Technology (CGPA: 8.25/10), core full-stack practice, and current focus areas in AI and Generative AI.
+* **Education:** Bachelor of Engineering in Computer Science at Bangalore Institute of Technology (CGPA: 8.25/10), with a concise graduation profile for recruiters.
 * **Modern Premium Visual Layer:** Engineered using standard `max-w-6xl` container spacing, alternating rhythm sections, code-themed terminal mockups, smooth scroll physics, and dark-on-light accessible contrast tokens (`bg-amber-100 text-amber-800`).
 * **100% Mobile Responsive:** All multi-column layouts stack fluidly below the `md` breakpoint.
 
