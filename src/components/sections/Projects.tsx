@@ -15,12 +15,9 @@ interface ProjectsProps {
 // Function to map a project id to a specific gradient banner layout
 function getProjectBanner(id: string, title: string) {
   let gradient = "from-indigo-500 via-purple-500 to-pink-500";
-  let patternCode = "AI_SUMMARIZER_PIPELINE";
+  let patternCode = "APPLICATION_SYSTEM";
 
-  if (id === "pricing") {
-    gradient = "from-purple-600 via-violet-500 to-indigo-500";
-    patternCode = "DYNAMIC_PRICING_FORECAST";
-  } else if (id === "hiretrack") {
+  if (id === "hiretrack") {
     gradient = "from-blue-600 via-indigo-500 to-sky-500";
     patternCode = "ATS_TRACKING_AUDIT_LOG";
   } else if (id === "jobtracker") {
@@ -119,6 +116,11 @@ export default function Projects({
               >
                 {/* Visual Header Banner */}
                 {getProjectBanner(project.id, project.title)}
+                {project.id === "hiretrack" && (
+                  <span className="absolute top-3 left-3 z-20 rounded-full border border-white/30 bg-white/95 px-3 py-1 text-[9px] font-bold uppercase tracking-widest text-accent-indigo shadow-sm">
+                    Primary Project
+                  </span>
+                )}
 
                 <div className="p-6 flex-1 flex flex-col justify-between gap-6">
                   {/* Title & Copy */}

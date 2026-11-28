@@ -7,8 +7,6 @@ import { Code2, Layout, Server, Database, Settings } from "lucide-react";
 
 interface SkillsSectionProps {
   onHoverSkill: (projectIds: string[] | null) => void;
-  onHoverProject: (skills: string[] | null) => void;
-  hoveredProjectIds: string[] | null;
   hoveredSkillNames: string[] | null;
 }
 
@@ -145,19 +143,18 @@ function getSkillIcon(id: string) {
 
 export default function Skills({
   onHoverSkill,
-  onHoverProject,
-  hoveredProjectIds,
   hoveredSkillNames,
 }: SkillsSectionProps) {
   const [activeSkillId, setActiveSkillId] = useState<string | null>(null);
-  const [activeProjectId, setActiveProjectId] = useState<string | null>(null);
 
   const categories = [
     { id: "languages", name: "Languages", icon: Code2, color: "text-blue-500 border-blue-500/20" },
     { id: "frontend", name: "Frontend", icon: Layout, color: "text-pink-500 border-pink-500/20" },
     { id: "backend", name: "Backend", icon: Server, color: "text-accent-indigo border-accent-indigo/20" },
     { id: "databases", name: "Databases", icon: Database, color: "text-amber-500 border-amber-500/20" },
-    { id: "devops", name: "DevOps & Tools", icon: Settings, color: "text-teal-500 border-teal-500/20" },
+    { id: "ai", name: "AI & Generative AI", icon: Database, color: "text-violet-500 border-violet-500/20" },
+    { id: "tools", name: "Tools & Platforms", icon: Settings, color: "text-teal-500 border-teal-500/20" },
+    { id: "core", name: "Core Computer Science", icon: Code2, color: "text-emerald-500 border-emerald-500/20" },
   ];
 
   const handleSkillMouseEnter = (skill: Skill) => {
@@ -196,18 +193,6 @@ export default function Skills({
           </p>
         </div>
 
-        {/* 🟢 Proficiency Legend Row */}
-        <div className="flex flex-wrap gap-4 text-xs font-semibold uppercase tracking-wider text-slate-500 mb-8 pb-4 border-b border-border-translucent">
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
-            <span>Core Stack</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0"></span>
-            <span>Actively Learning</span>
-          </div>
-        </div>
-
         {/* Categories Rows Grid Layout - Collapse below md */}
         <div className="space-y-8">
           {categories.map((cat) => {
@@ -234,8 +219,6 @@ export default function Skills({
                   {catSkills.map((skill) => {
                     const dimmed = isSkillDimmed(skill);
                     const isCoreSelected = activeSkillId === skill.id || (hoveredSkillNames && hoveredSkillNames.includes(skill.name));
-                    const isExploring = skill.id === "java"; // Java is the exploring one from our timeline study path
-
                     return (
                       <motion.div
                         key={skill.id}
@@ -260,12 +243,6 @@ export default function Skills({
                         {/* Name */}
                         <span className="mr-2">{skill.name}</span>
 
-                        {/* Status dot indicator */}
-                        {isExploring ? (
-                          <span className="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0" title="Actively Learning" />
-                        ) : (
-                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" title="Core Stack" />
-                        )}
                       </motion.div>
                     );
                   })}

@@ -3,7 +3,7 @@
 import React, { useEffect } from "react";
 import { Project } from "@/data/projects";
 import { motion } from "framer-motion";
-import { X, ExternalLink, Code2, Cpu, Wrench } from "lucide-react";
+import { X, ExternalLink, Cpu, Wrench } from "lucide-react";
 import { GithubIcon } from "@/components/ui/BrandIcons";
 
 interface CaseStudyModalProps {
@@ -147,23 +147,24 @@ export default function CaseStudyModal({ project, onClose }: CaseStudyModalProps
             </div>
           </div>
 
-          {/* Production Evolvement Path (Future roadmap details) */}
-          <div className="p-5 rounded-xl bg-emerald-50 border border-emerald-200/50 space-y-3 shadow-xs">
-            <div className="flex items-center gap-2 text-emerald-700">
-              <Wrench className="w-4 h-4" />
-              <h5 className="text-xs font-semibold uppercase tracking-wider">
-                Production Evolvement Path
-              </h5>
+          {project.improvements.length > 0 && (
+            <div className="p-5 rounded-xl bg-emerald-50 border border-emerald-200/50 space-y-3 shadow-xs">
+              <div className="flex items-center gap-2 text-emerald-700">
+                <Wrench className="w-4 h-4" />
+                <h5 className="text-xs font-semibold uppercase tracking-wider">
+                  Production Evolvement Path
+                </h5>
+              </div>
+              <ul className="space-y-2">
+                {project.improvements.map((imp, idx) => (
+                  <li key={idx} className="text-xs text-emerald-800 leading-relaxed flex items-start gap-2">
+                    <span className="text-accent-emerald">•</span>
+                    <span>{imp}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <ul className="space-y-2">
-              {project.improvements.map((imp, idx) => (
-                <li key={idx} className="text-xs text-emerald-800 leading-relaxed flex items-start gap-2">
-                  <span className="text-accent-emerald">•</span>
-                  <span>{imp}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          )}
         </div>
       </motion.div>
     </div>

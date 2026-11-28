@@ -23,7 +23,7 @@ export default function Contact() {
           <h2 className="text-xs md:text-sm font-bold tracking-widest text-accent-indigo uppercase block mb-1 border-l-2 border-accent-indigo pl-3">
             Get In Touch
           </h2>
-          <h3 className="text-3xl font-bold text-foreground tracking-tight mt-3">Let's Connect</h3>
+          <h3 className="text-3xl font-bold text-foreground tracking-tight mt-3">Let&apos;s Connect</h3>
           <div className="h-0.5 w-12 bg-accent-indigo mt-3.5"></div>
           
           <p className="text-muted text-sm md:text-base leading-relaxed max-w-md pt-2">

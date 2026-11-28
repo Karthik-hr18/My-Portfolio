@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { ArrowRight, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon, LeetcodeIcon } from "@/components/ui/BrandIcons";
 import { motion, Variants } from "framer-motion";
@@ -39,9 +40,11 @@ export default function Hero() {
             {/* Profile Avatar + Placement Kicker row */}
             <motion.div variants={itemVariants} className="flex items-center gap-5 pb-2 select-none">
               <div className="relative w-24 h-24 rounded-full overflow-hidden border-2 border-slate-200/80 bg-slate-50 shadow-sm shrink-0 flex items-center justify-center">
-                <img 
+                <Image
                   src="/assets/photo.jpeg" 
                   alt="Karthik Profile"
+                  width={96}
+                  height={96}
                   className="absolute inset-0 w-full h-full object-cover z-10"
                   onError={(e) => {
                     e.currentTarget.style.display = "none";
@@ -59,7 +62,7 @@ export default function Hero() {
               variants={itemVariants} 
               className="text-3xl md:text-5xl font-extrabold tracking-tight text-foreground leading-tight"
             >
-              Hi, I'm <span className="text-accent-indigo bg-gradient-to-r from-accent-indigo to-indigo-500 bg-clip-text text-transparent">Karthik H R</span>.
+              Hi, I&apos;m <span className="text-accent-indigo bg-gradient-to-r from-accent-indigo to-indigo-500 bg-clip-text text-transparent">Karthik H R</span>.
               <br />
               I build structured, performant web applications.
             </motion.h1>
@@ -152,29 +155,29 @@ export default function Hero() {
                 <div>
                   <span className="text-indigo-400">const</span> <span className="text-sky-300">developer</span> = &#123;
                   <div className="pl-4">
-                    <span className="text-slate-400">name:</span> <span className="text-emerald-400">"Karthik H R"</span>,
+                    <span className="text-slate-400">name:</span> <span className="text-emerald-400">&quot;Karthik H R&quot;</span>,
                   </div>
                   <div className="pl-4">
-                    <span className="text-slate-400">focus:</span> <span className="text-emerald-400">"Backend & Full-Stack Systems"</span>,
+                    <span className="text-slate-400">focus:</span> <span className="text-emerald-400">&quot;Backend &amp; Full-Stack Systems&quot;</span>,
                   </div>
                   <div className="pl-4">
-                    <span className="text-slate-400">status:</span> <span className="text-emerald-400">"Open to SDE-1 Opportunities"</span>,
+                    <span className="text-slate-400">status:</span> <span className="text-emerald-400">&quot;Open to SDE-1 Opportunities&quot;</span>,
                   </div>
                   <div className="pl-4">
                     <span className="text-slate-400">stack:</span> &#123;
                     <div className="pl-4">
-                      <span className="text-slate-400">languages:</span> [<span className="text-emerald-400">"Java"</span>, <span className="text-emerald-400">"TypeScript"</span>, <span className="text-emerald-400">"Python"</span>],
+                      <span className="text-slate-400">languages:</span> [<span className="text-emerald-400">&quot;Java&quot;</span>, <span className="text-emerald-400">&quot;Python&quot;</span>, <span className="text-emerald-400">&quot;JavaScript&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
                     </div>
                     <div className="pl-4">
-                      <span className="text-slate-400">databases:</span> [<span className="text-emerald-400">"PostgreSQL"</span>, <span className="text-emerald-400">"MongoDB"</span>],
+                      <span className="text-slate-400">databases:</span> [<span className="text-emerald-400">&quot;MongoDB&quot;</span>, <span className="text-emerald-400">&quot;Mongoose&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
                     </div>
                     <div className="pl-4">
-                      <span className="text-slate-400">frameworks:</span> [<span className="text-emerald-400">"Spring Boot"</span>, <span className="text-emerald-400">"FastAPI"</span>, <span className="text-emerald-400">"React"</span>]
+                      <span className="text-slate-400">frameworks:</span> [<span className="text-emerald-400">&quot;React.js&quot;</span>, <span className="text-emerald-400">&quot;Node.js&quot;</span>, <span className="text-emerald-400">&quot;Express.js&quot;</span>]
                     </div>
                     <div className="pl-2">&#125;,</div>
                   </div>
                   <div className="pl-4">
-                    <span className="text-slate-400">location:</span> <span className="text-emerald-400">"Bangalore, IN"</span>
+                    <span className="text-slate-400">location:</span> <span className="text-emerald-400">&quot;Bangalore, IN&quot;</span>
                   </div>
                   &#125;;
                 </div>

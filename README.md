@@ -10,9 +10,9 @@ A premium, recruiter-facing personal portfolio website designed to showcase full
 
 * **Interactive Skills Matrix:** A fluidly synced tech stack grid where hovering over a technology highlights the projects utilizing it (and vice versa), illustrating relational full-stack architectures.
 * **Deep-Dive Case Study Center:** Custom centered technical reviews outlining real-world architectural decisions, database schemas, API design, challenges, engineering trade-offs, and typical recruiter interview questions.
-* **Backend Study Timeline:** A transparent learning roadmap mapping academic achievements at Bangalore Institute of Technology (CGPA: 8.25), core full-stack practice, and active studies in Java backend architectures (Spring Boot, Redis caching, Docker containerization).
+* **Learning Timeline:** Academic achievements at Bangalore Institute of Technology (CGPA: 8.25/10), core full-stack practice, and current focus areas in AI and Generative AI.
 * **Modern Premium Visual Layer:** Engineered using standard `max-w-6xl` container spacing, alternating rhythm sections, code-themed terminal mockups, smooth scroll physics, and dark-on-light accessible contrast tokens (`bg-amber-100 text-amber-800`).
-* **100% Mobile Responsive:** All multi-column layouts stack fluidly below the `md` breakpoint, with touch sensor delay adjustments for Kanban drag-and-drop actions.
+* **100% Mobile Responsive:** All multi-column layouts stack fluidly below the `md` breakpoint.
 
 ---
 
@@ -22,28 +22,24 @@ A premium, recruiter-facing personal portfolio website designed to showcase full
 * **Styling:** Vanilla Tailwind CSS (v4 configuration)
 * **Animations:** Framer Motion (orchestrated exit/entry fades and translations)
 * **Scroll Engine:** Lenis Smooth Scroll (integrated client-side provider)
-* **Icons:** Lucide React + optimized inline brand SVGs (React, Node, Postgres, Docker, Git)
+* **Icons:** Lucide React + optimized inline brand SVGs
 * **Performance & Safety:** Fully type-safe data components, compiled with Next.js Turbopack compiler, optimized with static page pre-rendering.
 
 ---
 
 ## 📂 Core Projects Featured
 
-### 1. AI Dynamic Pricing & Demand Forecasting Platform
-* **Stack:** React, FastAPI, MongoDB, Docker, Python, TypeScript, XGBoost, Prophet, Scikit-learn, Pandas
-* **Overview:** An end-to-end pricing engine combining offline machine learning forecasts (Prophet, XGBoost) and heuristic margins to optimize prices dynamically.
+### 1. HireTrack ATS
+* **Stack:** React, JavaScript, Node.js, Express.js, MongoDB, JWT, RBAC
+* **Overview:** Applicant Tracking System with a nine-stage recruitment pipeline, role-based access control, candidate scorecards, resume uploads, REST APIs, and MongoDB aggregation.
 
-### 2. HireTrack ATS Platform
-* **Stack:** TypeScript Monorepo, Node.js, Express.js, MongoDB, Mongoose, Zod, React, Cloudinary
-* **Overview:** A collaborative applicant tracking system featuring shared workspace validation schemas (`@hiretrack/shared`) and diskless binary buffer uploads.
+### 2. Job Tracker
+* **Stack:** MongoDB, Express.js, React 19, Node.js, Tailwind CSS, JWT
+* **Overview:** Job application tracker with JWT authentication, a drag-and-drop Kanban board, analytics aggregation, and search.
 
-### 3. JobTracker Dashboard
-* **Stack:** JavaScript, Node.js, Express.js, MongoDB, Joi, React, @dnd-kit, Framer Motion
-* **Overview:** A touch-responsive personal job tracking pipeline with optimistic state synchronization and gesture isolation.
-
-### 4. MERN Expense Tracker
-* **Stack:** React 19, Node.js, Express.js, MongoDB, Mongoose, JWT, Bootstrap, Recharts
-* **Overview:** A full-stack MERN expense tracker featuring secure JWT per-user authentication and interactive monthly financial visualization charts.
+### 3. Expense Tracker
+* **Stack:** MongoDB, Express.js, React 19, Node.js, JWT, Recharts
+* **Overview:** MERN expense manager with protected REST APIs, CRUD operations, monthly analytics, and Recharts visualizations.
 
 ---
 

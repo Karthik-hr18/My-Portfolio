@@ -105,8 +105,6 @@ export default function Home() {
         <Hero />
         <Skills 
           onHoverSkill={handleHoverSkill}
-          onHoverProject={handleHoverProject}
-          hoveredProjectIds={hoveredProjectIds}
           hoveredSkillNames={hoveredSkillNames}
         />
         <Projects 
@@ -145,19 +143,27 @@ export default function Home() {
             "alumniOf": "Bangalore Institute of Technology",
             "url": "https://github.com/Karthik-hr18",
             "knowsAbout": [
-              "TypeScript",
               "JavaScript",
               "Python",
-              "FastAPI",
-              "React",
+              "Java",
+              "SQL",
+              "HTML5",
+              "CSS3",
+              "React.js",
               "Node.js",
               "Express.js",
               "MongoDB",
-              "PostgreSQL",
-              "Docker",
-              "Java",
-              "Data Structures",
-              "Algorithms"
+              "Mongoose",
+              "REST APIs",
+              "JWT Authentication",
+              "Role-Based Access Control",
+              "Large Language Models",
+              "Retrieval-Augmented Generation",
+              "AI Agents",
+              "Data Structures and Algorithms",
+              "Object-Oriented Programming",
+              "Database Management Systems",
+              "Computer Networks"
             ]
           })
         }}
