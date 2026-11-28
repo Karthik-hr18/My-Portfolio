@@ -166,13 +166,13 @@ export default function Hero() {
                   <div className="pl-4">
                     <span className="text-slate-400">stack:</span> &#123;
                     <div className="pl-4">
-                      <span className="text-slate-400">languages:</span> [<span className="text-emerald-400">&quot;Java&quot;</span>, <span className="text-emerald-400">&quot;Python&quot;</span>, <span className="text-emerald-400">&quot;JavaScript&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
+                      <span className="text-slate-400">languages:</span> [<span className="text-emerald-400">&quot;Java&quot;</span>, <span className="text-emerald-400">&quot;Python&quot;</span>, <span className="text-emerald-400">&quot;JavaScript&quot;</span>, <span className="text-emerald-400">&quot;TypeScript&quot;</span>],
                     </div>
                     <div className="pl-4">
-                      <span className="text-slate-400">databases:</span> [<span className="text-emerald-400">&quot;MongoDB&quot;</span>, <span className="text-emerald-400">&quot;Mongoose&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
+                      <span className="text-slate-400">databases:</span> [<span className="text-emerald-400">&quot;MongoDB&quot;</span>, <span className="text-emerald-400">&quot;PostgreSQL&quot;</span>, <span className="text-emerald-400">&quot;SQL&quot;</span>],
                     </div>
                     <div className="pl-4">
-                      <span className="text-slate-400">frameworks:</span> [<span className="text-emerald-400">&quot;React.js&quot;</span>, <span className="text-emerald-400">&quot;Node.js&quot;</span>, <span className="text-emerald-400">&quot;Express.js&quot;</span>]
+                      <span className="text-slate-400">frameworks:</span> [<span className="text-emerald-400">&quot;React.js&quot;</span>, <span className="text-emerald-400">&quot;Node.js&quot;</span>, <span className="text-emerald-400">&quot;FastAPI&quot;</span>]
                     </div>
                     <div className="pl-2">&#125;,</div>
                   </div>

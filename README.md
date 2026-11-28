@@ -29,15 +29,19 @@ A premium, recruiter-facing personal portfolio website designed to showcase full
 
 ## 📂 Core Projects Featured
 
-### 1. HireTrack ATS
+### 1. AI Dynamic Pricing & Demand Forecasting Platform
+* **Stack:** React, FastAPI, MongoDB, Docker, Python, TypeScript, XGBoost, Prophet, Scikit-learn, Pandas
+* **Overview:** An end-to-end pricing engine combining offline machine learning forecasts and heuristic margins to optimize prices dynamically.
+
+### 2. HireTrack ATS
 * **Stack:** React, JavaScript, Node.js, Express.js, MongoDB, JWT, RBAC
 * **Overview:** Applicant Tracking System with a nine-stage recruitment pipeline, role-based access control, candidate scorecards, resume uploads, REST APIs, and MongoDB aggregation.
 
-### 2. Job Tracker
+### 3. Job Tracker
 * **Stack:** MongoDB, Express.js, React 19, Node.js, Tailwind CSS, JWT
 * **Overview:** Job application tracker with JWT authentication, a drag-and-drop Kanban board, analytics aggregation, and search.
 
-### 3. Expense Tracker
+### 4. Expense Tracker
 * **Stack:** MongoDB, Express.js, React 19, Node.js, JWT, Recharts
 * **Overview:** MERN expense manager with protected REST APIs, CRUD operations, monthly analytics, and Recharts visualizations.
 

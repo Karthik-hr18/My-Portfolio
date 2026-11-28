@@ -144,6 +144,7 @@ export default function Home() {
             "url": "https://github.com/Karthik-hr18",
             "knowsAbout": [
               "JavaScript",
+              "TypeScript",
               "Python",
               "Java",
               "SQL",
@@ -154,6 +155,9 @@ export default function Home() {
               "Express.js",
               "MongoDB",
               "Mongoose",
+              "PostgreSQL",
+              "FastAPI",
+              "Docker",
               "REST APIs",
               "JWT Authentication",
               "Role-Based Access Control",

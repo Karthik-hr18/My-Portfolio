@@ -155,6 +155,7 @@ export default function Skills({
     { id: "ai", name: "AI & Generative AI", icon: Database, color: "text-violet-500 border-violet-500/20" },
     { id: "tools", name: "Tools & Platforms", icon: Settings, color: "text-teal-500 border-teal-500/20" },
     { id: "core", name: "Core Computer Science", icon: Code2, color: "text-emerald-500 border-emerald-500/20" },
+    { id: "devops", name: "DevOps & Tools", icon: Settings, color: "text-teal-500 border-teal-500/20" },
   ];
 
   const handleSkillMouseEnter = (skill: Skill) => {

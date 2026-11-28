@@ -17,7 +17,10 @@ function getProjectBanner(id: string, title: string) {
   let gradient = "from-indigo-500 via-purple-500 to-pink-500";
   let patternCode = "APPLICATION_SYSTEM";
 
-  if (id === "hiretrack") {
+  if (id === "pricing") {
+    gradient = "from-purple-600 via-violet-500 to-indigo-500";
+    patternCode = "DYNAMIC_PRICING_FORECAST";
+  } else if (id === "hiretrack") {
     gradient = "from-blue-600 via-indigo-500 to-sky-500";
     patternCode = "ATS_TRACKING_AUDIT_LOG";
   } else if (id === "jobtracker") {
